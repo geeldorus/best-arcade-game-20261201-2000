@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ABYSSAL LANTERN — Hunt of the Nine Reefs</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; background: #050914; height: 100%;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  #wrap { width: min(96vw, 960px); }
+  canvas {
+    display: block; width: 100%; height: auto; aspect-ratio: 3 / 2;
+    background: #0b3d5c; border-radius: 10px;
+    box-shadow: 0 0 0 1px rgba(127,224,255,0.25), 0 18px 60px rgba(0,0,0,0.6);
+    cursor: pointer;
+  }
+  #hint {
+    color: #9fb8cc; font-size: 13px; text-align: center; margin: 10px 0 0;
+    line-height: 1.5;
+  }
+  #hint b { color: #ffe27f; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="640" aria-label="Abyssal Lantern arcade game"></canvas>
+  <p id="hint"><b>ABYSSAL LANTERN</b> — Mara Voss pilots the lantern-sub <i>Glowfin</i> through twelve reefs.
+  Move: WASD / arrows &nbsp;·&nbsp; Fire: Space / Z / click &nbsp;·&nbsp; Bomb: X &nbsp;·&nbsp; Pause: P &nbsp;·&nbsp; Mute: M</p>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
